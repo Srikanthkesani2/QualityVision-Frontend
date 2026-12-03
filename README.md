@@ -1,1 +1,0 @@
-# QualityVision-Frontend
